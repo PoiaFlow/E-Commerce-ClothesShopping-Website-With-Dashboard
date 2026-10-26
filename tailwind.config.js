@@ -124,6 +124,9 @@ export default {
                 'margin-lg': '5rem',
                 gutter: '1.5rem',
                 'space-md': '1rem',
+                'px-margin-mobile': '1rem',
+                'px-margin': '1.5rem',
+                'px-margin-md': '2rem',
             },
             fontSize: {
                 'display-hero': ['3.5rem', { lineHeight: '1.15', letterSpacing: '-0.02em', fontWeight: '400' }],
