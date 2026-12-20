@@ -53,3 +53,6 @@ class Admin extends Authenticatable
         return $this->morphMany(Notification::class, 'notifiable')->latest();
     }
 }
+
+
+
